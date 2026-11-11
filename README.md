@@ -14,7 +14,7 @@ I like questions where economics, data and a decision meet: what drives a price,
 | [The Profit Curve](https://github.com/karanbaylav/profit-curve-bank-profitability) | Tests whether U.S. bank profitability is a nonlinear (inverted-U) function of the Federal Funds Rate on ~640K bank-quarter observations, 2001–2023 | Python, panel fixed effects, Lasso, Gradient Boosting, SHAP |
 | [What sets the price of a Barcelona flat?](https://github.com/karanbaylav/barcelona-housing-price-ml) | Explains and predicts ~46K Idealista asking prices: hedonic regression vs Random Forest vs XGBoost (R² 0.84 → 0.91 on held-out flats), with SHAP showing the non-linear centre premium | Python, statsmodels, scikit-learn, XGBoost, SHAP |
 
-Next: financial valuation models (DCF, comparables, LBO).
+Next: more work on financial risk management and financial valuation models.
 
 ## Toolkit
 
