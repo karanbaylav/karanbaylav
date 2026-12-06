@@ -36,8 +36,7 @@ Every number is reproduced by one command, every rule is written down before the
 - **Languages and data:** Python (pandas, NumPy, scikit-learn, XGBoost, statsmodels), SQL (DuckDB), Excel, Power BI
 - **Methods:** logistic and hazard models, scorecards, out-of-time validation, panel regression, random forest and XGBoost, SHAP, vintage analysis, scenario analysis
 - **Other:** financial modelling, policy evaluation, report writing
-- **Spoken languages:** Turkish (native), English (C2), Italian (B1), Spanish (B1)
-
+- **Spoken languages:** Turkish (native), English (C2), Italian (B1)
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/karan-baylav)
