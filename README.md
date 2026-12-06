@@ -6,7 +6,6 @@ Bocconi graduate (BSc International Politics and Government, October 2026), base
 
 - Studied at Bocconi University, with a semester at Esade Business School in Barcelona (Financial Modeling, Data Analytics with Python, Data Analysis)
 - About 65 of my 180 Bocconi credits are in economics, finance and statistics
-- Founded an AI investment assistant for Turkish retail investors (Fynco), where I led market research and the business model
 - Long-term interest: data and analytics for finance and football
 - Improving my Italian (B1 now, working towards B2)
 
@@ -25,13 +24,15 @@ Every number is reproduced by one command, every rule is written down before the
 
 ## Other projects
 
-- **Thesis, NIS2 implementation in the EU:** built an original dataset covering the 27 member states to study why countries implement the same EU cybersecurity rules differently. Statistical models and robustness checks compare competing explanations.
-- **The Profit Curve, interest rates and U.S. bank profitability, 2001-2023 (Esade):** analysed about 640,000 bank-quarter observations with econometric and machine-learning methods and presented the drivers with data visualisation.
-- **Barcelona housing prices:** price model comparing OLS, random forest and XGBoost, with SHAP to explain the predictions.
-- **Milan Airbnb:** SQL analysis project.
+| Project | What it does | Stack |
+|---|---|---|
+| [NIS2 implementation across the EU27](https://github.com/karanbaylav/nis2-implementation-eu27) | Undergraduate thesis. Tests whether general administrative capacity or cyber-specific governance explains why member states transposed the NIS2 Directive at different speeds, using an original, hand-verified dataset covering all 27 member states | Python, survival and ordinal models |
+| [The Profit Curve](https://github.com/karanbaylav/profit-curve-bank-profitability) | Tests whether U.S. bank profitability is an inverted-U function of the Federal Funds Rate, on about 640,000 bank-quarter observations, 2001-2023 | Python, panel fixed effects, Lasso, gradient boosting, SHAP |
+| [What sets the price of a Barcelona flat?](https://github.com/karanbaylav/barcelona-housing-price-ml) | Explains and predicts about 46,000 Idealista asking prices: regression vs random forest vs XGBoost (R-squared 0.84 to 0.91 on held-out flats), with SHAP showing the centre premium | Python, statsmodels, scikit-learn, XGBoost, SHAP |
+| [Milan Airbnb market analysis](https://github.com/karanbaylav/milan-airbnb-sql) | SQL analysis of Inside Airbnb data for Milan: July 2019 compared with September 2026, with data rules written before the results and a December 2025 replication | SQL (DuckDB), Python |
 
-## Experience
+## Skills
 
-- **Co-founder and Head of Business Strategy, Fynco Yatirim (May-Sep 2026):** market and user research, competitor analysis, willingness-to-pay research and a three-revenue-line business model for an AI investment assistant. The venture ended after a co-founder disagreement.
-- **Summer intern, Arts and Events, Arkas Holding (Jul-Sep 2024):** helped open a new art centre and made social media materials.
-- **Summer intern, Non-Fiction Production, BluTV, Warner Bros. Discovery
+- **Languages and data:** Python (pandas, NumPy, scikit-learn, XGBoost, statsmodels), SQL (DuckDB), Excel, Power BI
+- **Methods:** logistic and hazard models, scorecards, out-of-time validation, panel regression, random forest and XGBoost, SHAP, vintage analysis, scenario analysis
+- **Other:** financial
