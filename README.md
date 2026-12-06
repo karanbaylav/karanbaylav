@@ -1,6 +1,6 @@
 # Karan Baylav
 
-Bocconi graduate (BSc International Politics and Government, October 2026), based in Milan. I use data and statistics to answer practical questions about credit risk, financial markets and public policy. I'm looking for an internship in Italy that starts now, and I'm open to any location in the country.
+Bocconi BSc graduate, based in Milan. I like to use data and statistics to answer practical questions. I'm looking for an internship in Italy that starts now, and I'm open to any location in the country.
 
 ## About me
 
